@@ -1,0 +1,27 @@
+.background {
+    background-image: url(GameResources/background.png);
+    background-size: 100%;
+
+}
+
+.boy {
+    height: 250px;
+    margin-top: 320px;
+    margin-left: -20px;
+}
+
+.score {
+    font-size: 50px;
+    color: red;
+    font-weight: bold;
+    position: absolute;
+    top: 20px;
+    left: 60px;
+}
+
+.flame {
+    height: 150px;
+    position: absolute;
+    margin-top: 420px;
+    margin-left: 100px;
+}
